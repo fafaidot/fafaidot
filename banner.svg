@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="78%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#1D2028" />
+      <stop offset="55%" stop-color="#0E0F12" />
+      <stop offset="100%" stop-color="#080809" />
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#222429" />
+    </pattern>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="24" fill="url(#glow)" stroke="#222429" stroke-width="1.5" />
+  <rect x="1" y="1" width="1198" height="258" rx="24" fill="url(#dots)" opacity="0.55" />
+
+  <!-- Subtle architectural geometric motif on right -->
+  <g opacity="0.92" transform="translate(860, 56)">
+    <!-- Mini obsidian card representing Windows shell UI -->
+    <rect x="0" y="0" width="280" height="148" rx="20" fill="#101114" stroke="#222429" stroke-width="1.2" />
+    <circle cx="26" cy="24" r="4" fill="#2A2D35" />
+    <circle cx="40" cy="24" r="4" fill="#2A2D35" />
+    <circle cx="54" cy="24" r="4" fill="#2A2D35" />
+    <line x1="20" y1="44" x2="260" y2="44" stroke="#1D1F25" stroke-width="1" />
+    <!-- Mini toggle row -->
+    <rect x="20" y="60" width="130" height="10" rx="5" fill="#242730" />
+    <rect x="220" y="55" width="40" height="20" rx="10" fill="#F4F4F5" />
+    <circle cx="250" cy="65" r="7" fill="#080809" />
+    <!-- Mini slider row -->
+    <rect x="20" y="96" width="96" height="10" rx="5" fill="#1D1F25" />
+    <rect x="148" y="99" width="112" height="4" rx="2" fill="#222429" />
+    <rect x="148" y="99" width="76" height="4" rx="2" fill="#F4F4F5" />
+    <circle cx="224" cy="101" r="6" fill="#F4F4F5" />
+    <!-- Mini floating pill bar at bottom -->
+    <rect x="52" y="122" width="176" height="14" rx="7" fill="#17191F" stroke="#2B2E37" stroke-width="1" />
+    <circle cx="116" cy="129" r="2.6" fill="#F4F4F5" />
+    <circle cx="132" cy="129" r="2.6" fill="#8A8D96" />
+    <circle cx="148" cy="129" r="2.6" fill="#8A8D96" />
+    <circle cx="164" cy="129" r="2.6" fill="#8A8D96" />
+  </g>
+
+  <!-- Name & handle -->
+  <text x="64" y="114" fill="#F4F4F5" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="52" font-weight="600" letter-spacing="-1.2">Fafa</text>
+  <rect x="192" y="84" width="102" height="30" rx="15" fill="#14161B" stroke="#262932" stroke-width="1" />
+  <text x="243" y="104" text-anchor="middle" fill="#8A8D96" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="500">@fafaidot</text>
+
+  <!-- Subtitle -->
+  <text x="66" y="156" fill="#A1A5B0" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" font-weight="400">Building native Windows desktop apps, shell enhancements, and audio tools.</text>
+
+  <!-- Subtle bottom status line -->
+  <circle cx="72" cy="204" r="4" fill="#22C55E" />
+  <text x="86" y="209" fill="#8A8D96" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="400">C++20  ·  Win32 / DirectComposition  ·  TypeScript  ·  Windows 11</text>
+</svg>
