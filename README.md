@@ -7,7 +7,7 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/fafaidot/ModernStart">
+      <a href="https://fafaidot.github.com/ModernStart">
         <img src="./card-modernstart.svg" alt="ModernStart" width="100%" />
       </a>
     </td>
