@@ -7,12 +7,12 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://fafaidot.github.com/ModernStart">
+      <a href="https://fafaidot.github.io/ModernStart">
         <img src="./card-modernstart.svg" alt="ModernStart" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/fafaidot/Prism-Soundboard">
+      <a href="https://fafaidot.github.io/Prism-Soundboard">
         <img src="./card-prism.svg" alt="Prism Soundboard" width="100%" />
       </a>
     </td>
