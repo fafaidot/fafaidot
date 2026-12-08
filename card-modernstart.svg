@@ -9,7 +9,7 @@
 
   <text x="74" y="51" fill="#F4F4F5" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="600">ModernStart</text>
   <rect x="486" y="28" width="66" height="26" rx="13" fill="#17191F" stroke="#262932" stroke-width="1" />
-  <text x="519" y="45" text-anchor="middle" fill="#A1A5B0" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">v1.0.0</text>
+  <text x="519" y="45" text-anchor="middle" fill="#A1A5B0" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">v1.0.1</text>
 
   <text x="28" y="94" fill="#A1A5B0" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15">Native Windows 11 Start menu, floating taskbar,</text>
   <text x="28" y="117" fill="#A1A5B0" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15">and frosted-glass context menu enhancement.</text>
